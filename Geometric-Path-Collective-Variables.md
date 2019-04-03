@@ -232,7 +232,8 @@ Contents of `path.txt`:
 ## Limitations
 ### _z_(_**ξ**_) is not differentiable when it is zero
 The equation for _z_(_**ξ**_) can be found at https://plumed.github.io/doc-v2.5/user-doc/html/_p_a_t_h.html
-There are two workarounds: (1) set the derivatives to zero when _z_(_**ξ**_) is zero; (2) use _z_(_**ξ**_)^2 instead of _z_(_**ξ**_)
+There are two workarounds: (1) set the derivatives to zero when _z_(_**ξ**_) is zero; (2) use _z_(_**ξ**_)^2 instead of _z_(_**ξ**_).
+
 Currently the implementation use (1) for default. If you want to use (2), turn on `useZsquare` in `gzpath` or `gzpathCV`.
 
 ### Supported sub-collective variables
