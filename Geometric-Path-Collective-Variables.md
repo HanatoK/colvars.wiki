@@ -237,11 +237,7 @@ There are two workarounds: (1) set the derivatives to zero when _z_(_**ξ**_) is
 Currently the implementation use (1) for default. If you want to use (2), turn on `useZsquare` in `gzpath` or `gzpathCV`.
 
 ### Supported sub-collective variables
-The implementation now only supports `dihedral`, `distance` and `angle` as sub-CVs. However, if you want to use other combination of sub-CVs, for example `distanceZ`, the modification of code is very straightforward. Take a look at the 'init_string_cv_map' function at the end of `colvarcomp_gpath.cpp` and add a line in it:
-
-```
-string_cv_map["distanceZ"] = [](std::string conf){return new colvar::distance_z(conf);};
-```
+The implementation now only supports linear combination of other CVs. Scripted functions or lepton custom funtions are not supported.
 
 ### Supported compilers
 A C++11 compatible compiler is required. If you use the gcc 4.8 version, you may need to add `-std=c++11` flag when compiling NAMD.
