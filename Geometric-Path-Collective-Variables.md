@@ -1,12 +1,18 @@
 The geometric path collective variables is a set of CVs to define a path in the space of other CVs or atomic coordinates. This set of CVs contains two variables, _s_(_**ξ**_) and _z_(_**ξ**_). The former depicts the progress along the path and the latter measures the distance from current image to the path.
 ## Installation
-Clone this fork of colvars:
+> Clone this fork of colvars:
 
-```git clone https://github.com/HanatoK/colvars.git```
+> ```git clone https://github.com/HanatoK/colvars.git```
 
-Switch to the `gpathCV` branch by running:
+> Switch to the `gpathCV` branch by running:
 
-``` git checkout gpathCV```
+> ``` git checkout gpathCV```
+
+======Update 2019-07-29======
+
+The `gpathCV` branch has been merged into the official colvars repository and then deleted, so you need to clone `https://github.com/Colvars/colvars` and use the `master` branch instead.
+
+=============================
 
 Download NAMD from https://www.ks.uiuc.edu/Development/Download/download.cgi?PackageName=NAMD and extract the tarball.
 
@@ -37,26 +43,26 @@ colvar {
 
     gspath {
         atoms {atomnumbers { 1 5 6 7 9 11 15 16 17 19 }}
-        refPositionFile1 string-00.pdb
-        refPositionFile2 string-01.pdb
-        refPositionFile3 string-02.pdb
-        refPositionFile4 string-03.pdb
-        refPositionFile5 string-04.pdb
-        refPositionFile6 string-05.pdb
-        refPositionFile7 string-06.pdb
-        refPositionFile8 string-07.pdb
-        refPositionFile9 string-08.pdb
-        refPositionFile10 string-09.pdb
-        refPositionFile11 string-10.pdb
-        refPositionFile12 string-11.pdb
-        refPositionFile13 string-12.pdb
-        refPositionFile14 string-13.pdb
-        refPositionFile15 string-14.pdb
-        refPositionFile16 string-15.pdb
-        refPositionFile17 string-16.pdb
-        refPositionFile18 string-17.pdb
-        refPositionFile19 string-18.pdb
-        refPositionFile20 string-19.pdb
+        refPositionsFile1 string-00.pdb
+        refPositionsFile2 string-01.pdb
+        refPositionsFile3 string-02.pdb
+        refPositionsFile4 string-03.pdb
+        refPositionsFile5 string-04.pdb
+        refPositionsFile6 string-05.pdb
+        refPositionsFile7 string-06.pdb
+        refPositionsFile8 string-07.pdb
+        refPositionsFile9 string-08.pdb
+        refPositionsFile10 string-09.pdb
+        refPositionsFile11 string-10.pdb
+        refPositionsFile12 string-11.pdb
+        refPositionsFile13 string-12.pdb
+        refPositionsFile14 string-13.pdb
+        refPositionsFile15 string-14.pdb
+        refPositionsFile16 string-15.pdb
+        refPositionsFile17 string-16.pdb
+        refPositionsFile18 string-17.pdb
+        refPositionsFile19 string-18.pdb
+        refPositionsFile20 string-19.pdb
     }
 }
 
@@ -67,26 +73,26 @@ colvar {
     upperboundary         99.0
     gzpath {
         atoms {atomnumbers { 1 5 6 7 9 11 15 16 17 19 }}
-        refPositionFile1 string-00.pdb
-        refPositionFile2 string-01.pdb
-        refPositionFile3 string-02.pdb
-        refPositionFile4 string-03.pdb
-        refPositionFile5 string-04.pdb
-        refPositionFile6 string-05.pdb
-        refPositionFile7 string-06.pdb
-        refPositionFile8 string-07.pdb
-        refPositionFile9 string-08.pdb
-        refPositionFile10 string-09.pdb
-        refPositionFile11 string-10.pdb
-        refPositionFile12 string-11.pdb
-        refPositionFile13 string-12.pdb
-        refPositionFile14 string-13.pdb
-        refPositionFile15 string-14.pdb
-        refPositionFile16 string-15.pdb
-        refPositionFile17 string-16.pdb
-        refPositionFile18 string-17.pdb
-        refPositionFile19 string-18.pdb
-        refPositionFile20 string-19.pdb
+        refPositionsFile1 string-00.pdb
+        refPositionsFile2 string-01.pdb
+        refPositionsFile3 string-02.pdb
+        refPositionsFile4 string-03.pdb
+        refPositionsFile5 string-04.pdb
+        refPositionsFile6 string-05.pdb
+        refPositionsFile7 string-06.pdb
+        refPositionsFile8 string-07.pdb
+        refPositionsFile9 string-08.pdb
+        refPositionsFile10 string-09.pdb
+        refPositionsFile11 string-10.pdb
+        refPositionsFile12 string-11.pdb
+        refPositionsFile13 string-12.pdb
+        refPositionsFile14 string-13.pdb
+        refPositionsFile15 string-14.pdb
+        refPositionsFile16 string-15.pdb
+        refPositionsFile17 string-16.pdb
+        refPositionsFile18 string-17.pdb
+        refPositionsFile19 string-18.pdb
+        refPositionsFile20 string-19.pdb
     }
 }
 
